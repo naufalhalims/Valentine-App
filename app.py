@@ -236,6 +236,21 @@ html, body {
 <div id="ui-panel">
   <div class="panel-title">💖 For Cilla</div>
 
+  <div style="display:flex;flex-direction:column;gap:8px;">
+    <button class="action-btn" id="btn-camera">
+      <span class="material-symbols-outlined">videocam</span>
+      <span>Enable Gesture</span>
+    </button>
+    <button class="action-btn" id="btn-fullscreen">
+      <span class="material-symbols-outlined">fullscreen</span>
+      <span>Fullscreen</span>
+    </button>
+    <button class="action-btn" id="btn-hide-panel">
+      <span class="material-symbols-outlined">visibility_off</span>
+      <span>Hide Panel</span>
+    </button>
+  </div>
+
   <!-- Manual pattern select (always available) -->
   <div>
     <div class="section-label">Pattern (tap to select)</div>
@@ -359,20 +374,7 @@ html, body {
     </div>
   </div>
 
-  <div style="display:flex;flex-direction:column;gap:8px;">
-    <button class="action-btn" id="btn-camera">
-      <span class="material-symbols-outlined">videocam</span>
-      <span>Enable Gesture</span>
-    </button>
-    <button class="action-btn" id="btn-fullscreen">
-      <span class="material-symbols-outlined">fullscreen</span>
-      <span>Fullscreen</span>
-    </button>
-    <button class="action-btn" id="btn-hide-panel">
-      <span class="material-symbols-outlined">visibility_off</span>
-      <span>Hide Panel</span>
-    </button>
-  </div>
+
 </div>
 
 <button id="toggle-panel" title="Show Panel">
